@@ -227,3 +227,9 @@ The coefficient of variation is 36.91%, indicating considerable uncertainty in s
 * Visual Studio Code
 * Git
 * GitHub
+
+---
+
+## Dataset source: [Aerospace Supply Chain Performance & Forecasting](https://www.kaggle.com/datasets/robertocarlost/aerospace-supply-chain-performance-and-forecasting/data)
+
+
