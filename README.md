@@ -1,4 +1,3 @@
-# Aerospace-Supply-Chain-Performance
 # Aerospace Supply Chain Performance Analysis
 
 ## Project Overview
